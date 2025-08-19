@@ -1,0 +1,17 @@
+.dot{
+  height: 8px;
+  width: 8px;
+
+  background-color: rgb(7, 202, 7);
+ 
+ 
+  
+}
+
+.search {
+  width: 50%; 
+}
+
+.search input {
+  padding-left: 2.5rem;
+}

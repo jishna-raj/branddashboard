@@ -1,0 +1,67 @@
+.lead-modal .modal-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+    padding: 15px 20px;
+}
+
+.lead-modal .modal-title {
+    font-weight: 700;
+    color: #343a40;
+    display: flex;
+    align-items: center;
+    font-size: 1.2rem;
+}
+
+.lead-modal .modal-body {
+    padding: 20px;
+}
+
+
+.lead-modal .form-group {
+    margin-bottom: 0;
+}
+
+
+
+
+
+
+.lead-modal .form-control:focus,
+.lead-modal .form-select:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25) !important;
+}
+
+.lead-modal .modal-footer-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+
+.lead-modal .cancel-btn:hover {
+    background-color: #5a6268;
+}
+
+
+
+.lead-modal .save-btn:hover {
+    background-color: #0b5ed7;
+}
+
+
+@media (max-width: 768px) {
+    .lead-modal .form-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .lead-modal .modal-header {
+        padding: 12px 15px;
+    }
+    
+    .lead-modal .modal-body {
+        padding: 15px;
+    }
+}

@@ -1,0 +1,31 @@
+.icons{
+    margin-top: 13px;
+
+
+}
+
+.top-icons{
+    margin-top: 5px;
+}
+
+
+@media (min-width: 992px) {
+    .sidebar {
+        width: 200px; 
+    }
+    
+    .icons {
+        justify-content: flex-start;
+        padding-left: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .sidebar {
+        width: 60px;
+    }
+    
+    .icons {
+        padding: 8px 0;
+    }
+}
